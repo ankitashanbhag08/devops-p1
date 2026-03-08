@@ -1,12 +1,10 @@
-echo "# devops-p1" >> README.md
-git init
+#Initializing git
+    git init
 git branch -M main
 git remote add origin https://github.com/ankitashanbhag08/devops-p1.git
 git add file1.txt
 git add file2.txt
-
-
-git commit -m "first commit"
-
-
+git commit -m "add files"
 git push -u origin main
+git branch feature/updating-codes
+git checkout feature/updating-codes
